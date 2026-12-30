@@ -1,0 +1,32 @@
+<!-- title: Shop | nav: shop -->
+<section class="phero">
+  <div class="wrap">
+    <nav class="crumb" aria-label="현재 위치"><a href="index.html">Home</a><i>/</i><span>Shop</span></nav>
+    <h1>Hi, Moss <em>Product</em><small id="shopCat">전체 제품</small></h1>
+    <div class="tabs" id="shopTabs" role="group" aria-label="제품 분류" style="margin-top:34px">
+      <button data-cat="0" aria-pressed="true">전체</button>
+      <button data-cat="1" aria-pressed="false">DIY 원예키트/화병</button>
+      <button data-cat="2" aria-pressed="false">이끼/식물</button>
+      <button data-cat="3" aria-pressed="false">미니어처/도구</button>
+      <button data-cat="4" aria-pressed="false">기업전용</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec last" style="padding-top:0">
+  <div class="wrap">
+    <div class="toolbar">
+      <p class="count">총 <b id="shopCount">0</b>개의 제품이 있습니다.</p>
+      <div class="field">
+        <input class="inp pillf" id="shopKw" type="search" placeholder="제품명 검색" aria-label="제품명 검색">
+        <select class="sel pillf" id="shopSort" aria-label="정렬">
+          <option value="rec">추천순</option>
+          <option value="low">낮은 가격순</option>
+          <option value="high">높은 가격순</option>
+        </select>
+      </div>
+    </div>
+    <div class="grid g4" id="shopGrid"></div>
+    <p class="note" id="wholesale" hidden>기업전용 제품은 총 35개 중 일부만 시안에 담았습니다. 전체 목록은 <a href="https://himoss.co.kr/shop.php?goPage=GoodList&cat_no=4" target="_blank" rel="noopener" style="text-decoration:underline">현재 쇼핑몰</a>에서 확인할 수 있습니다.</p>
+  </div>
+</section>

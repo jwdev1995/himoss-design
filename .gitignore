@@ -1,0 +1,6 @@
+HANDOFF.md
+ref/
+*.bak
+*.bak.*
+.DS_Store
+.claude/

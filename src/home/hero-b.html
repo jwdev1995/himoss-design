@@ -1,0 +1,65 @@
+<span id="top"></span>
+
+<!-- HERO (B안: 3D 테라리움이 만들어진 뒤 병 속으로 들어가는 모션그래픽) -->
+<section class="b3d filming" id="b3d">
+  <div class="b3d-pin">
+    <img class="b3d-photo" src="https://himoss.co.kr/uploaded/shop_good/20/0c97a1276bbeaa83783bf2fff77c0e100.jpg" alt="" loading="lazy">
+    <div class="jar-film">
+      <video muted poster="https://himoss.co.kr/uploaded/banner/3661602a315e1604d122712c6be0860d.jpg" playsinline loop preload="metadata" src="https://himoss.co.kr/video.mp4" aria-label="하이모스 테라리움 제작 과정"></video>
+      <div class="film-nav" role="group" aria-label="제작 영상 장면 선택">
+        <button type="button" class="film-play paused" aria-label="영상 재생"></button>
+        <button type="button" data-time="0">준비</button>
+        <button type="button" data-time="5">자갈</button>
+        <button type="button" data-time="12.7">흙</button>
+        <button type="button" data-time="24">식물</button>
+        <button type="button" data-time="32">토끼</button>
+        <button type="button" data-time="43">완성</button>
+      </div>
+    </div>
+    <button class="mode-switch" type="button">3D로 만들기</button>
+    <canvas id="b3dCanvas" role="img" aria-label="유리병에 자갈, 흙, 이끼, 식물을 차례로 담아 테라리움을 완성한 뒤 병 속으로 들어가는 3D 애니메이션"></canvas>
+    <div class="b3d-vig" aria-hidden="true"></div>
+
+    <div class="b3d-copy">
+      <span class="eyebrow">Moss &amp; Terrarium Studio</span>
+      <h1>당신의 일상에<br><em class="k">자연</em>을 더하다</h1>
+      <p class="lead">유리병 하나에 자갈, 흙, 이끼, 식물을 차례로 담으면 나만의 작은 숲이 완성됩니다.</p>
+      <div class="cta">
+        <a class="btn solid" href="#shop">키트 둘러보기 <svg><use href="#arr"/></svg></a>
+        <a class="btn ghost" href="#class">기업 · 단체 클래스</a>
+      </div>
+    </div>
+
+    <div class="jar-ui">
+      <p class="jar-cap" id="jarCap"><b>01</b><span>배수층 깔기</span></p>
+      <div class="jar-steps" role="group" aria-label="테라리움 만드는 순서">
+        <button type="button" aria-pressed="false" data-n="1">자갈</button>
+        <button type="button" aria-pressed="false" data-n="2">흙</button>
+        <button type="button" aria-pressed="false" data-n="3">이끼</button>
+        <button type="button" aria-pressed="false" data-n="4">식물</button>
+        <button type="button" aria-pressed="false" data-n="5">완성</button>
+      </div>
+    </div>
+
+    <button type="button" class="b3d-hint" id="b3dDive"><span>병 속으로 들어가기</span><i aria-hidden="true"></i></button>
+
+    <div class="b3d-in" inert>
+      <span class="eyebrow">Inside the jar</span>
+      <h2>유리병 속 <em class="k">작은 숲</em></h2>
+      <p>손바닥만 한 병 안에도 숲의 시간이 흐릅니다.</p>
+      <div class="cta">
+        <a class="btn lime" href="#shop">키트 둘러보기 <svg><use href="#arr"/></svg></a>
+        <button type="button" class="btn line" id="b3dBack">밖으로 나가기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq" aria-hidden="true">
+  <div class="mq-track">
+    <span>테라리움 DIY 키트</span><span>이끼 · 식물</span><span>직원복지</span><span>자연생태교육</span><span>교사연수</span><span>힐링프로그램</span><span>오프라인 공방</span>
+    <span>테라리움 DIY 키트</span><span>이끼 · 식물</span><span>직원복지</span><span>자연생태교육</span><span>교사연수</span><span>힐링프로그램</span><span>오프라인 공방</span>
+  </div>
+</div>
+

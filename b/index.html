@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>당신의 일상에 자연을 더하다 — 하이모스 Hi, Moss (B안 · 유리병 속으로)</title>
+<meta name="description" content="이끼와 테라리움으로 일상에 작은 자연을 더하는 하이모스. DIY 키트, 이끼·식물, 기업/단체 클래스, 세종 오프라인 공방.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200..600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link href="../assets/site.css" rel="stylesheet">
+<link href="../assets/theme-b.css" rel="stylesheet">
+</head>
+<body class="home theme-b">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></symbol>
+  <symbol id="leaf" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22C4 11 10 4 22 4c0 12-7 18-18 18Z"/><path d="M4 22 15 11"/></symbol>
+  <symbol id="bag" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h12l-1 10H4L3 6Z"/><path d="M6 6V5a3 3 0 0 1 6 0v1"/></symbol>
+  <symbol id="down" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></symbol>
+</svg>
+
+<header class="hd" id="hd">
+  <a class="logo" href="index.html" aria-label="하이모스 홈"><svg><use href="#leaf"/></svg><span>Hi, <i>Moss</i></span></a>
+  <nav class="gnb" aria-label="주메뉴">
+    <a href="about.html">About</a>
+    <a href="shop.html">Shop</a>
+    <a href="class.html">Class</a>
+    <a href="stories.html">Stories</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="util">
+    <a class="txt" href="https://himoss.co.kr/member.php?goPage=Login">로그인</a>
+    <a class="txt" href="https://himoss.co.kr/member.php?goPage=Agree">회원가입</a>
+    <a class="pill" href="contact.html" aria-label="클래스 문의"><svg width="14" height="14"><use href="#leaf"/></svg><span>클래스 문의</span></a>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <nav aria-label="모바일 메뉴">
+    <a class="big" href="about.html">About<small>하이모스</small></a>
+    <a class="big" href="shop.html">Shop<small>키트 · 이끼 · 도구</small></a>
+    <a class="big" href="class.html">Class<small>기업/단체 · 공방</small></a>
+    <a class="big" href="stories.html">Stories<small>스토리 · 리뷰</small></a>
+    <a class="big" href="contact.html">Contact<small>문의하기</small></a>
+  </nav>
+  <div class="sub">
+    <a href="https://himoss.co.kr/member.php?goPage=Login">로그인</a>
+    <a href="https://himoss.co.kr/member.php?goPage=Agree">회원가입</a>
+    <a href="https://www.instagram.com/hi_moss_gallery/">Instagram</a>
+    <a href="https://www.youtube.com/channel/UCE5pEJ5-0zAh6eAHQtpkeTA">YouTube</a>
+  </div>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- HERO (B안: 3D 테라리움이 만들어진 뒤 병 속으로 들어가는 모션그래픽) -->
+<section class="b3d filming" id="b3d">
+  <div class="b3d-pin">
+    <img class="b3d-photo" src="https://himoss.co.kr/uploaded/shop_good/20/0c97a1276bbeaa83783bf2fff77c0e100.jpg" alt="" loading="lazy">
+    <div class="jar-film">
+      <video muted poster="https://himoss.co.kr/uploaded/banner/3661602a315e1604d122712c6be0860d.jpg" playsinline loop preload="metadata" src="https://himoss.co.kr/video.mp4" aria-label="하이모스 테라리움 제작 과정"></video>
+      <div class="film-nav" role="group" aria-label="제작 영상 장면 선택">
+        <button type="button" class="film-play paused" aria-label="영상 재생"></button>
+        <button type="button" data-time="0">준비</button>
+        <button type="button" data-time="5">자갈</button>
+        <button type="button" data-time="12.7">흙</button>
+        <button type="button" data-time="24">식물</button>
+        <button type="button" data-time="32">토끼</button>
+        <button type="button" data-time="43">완성</button>
+      </div>
+    </div>
+    <button class="mode-switch" type="button">3D로 만들기</button>
+    <canvas id="b3dCanvas" role="img" aria-label="유리병에 자갈, 흙, 이끼, 식물을 차례로 담아 테라리움을 완성한 뒤 병 속으로 들어가는 3D 애니메이션"></canvas>
+    <div class="b3d-vig" aria-hidden="true"></div>
+
+    <div class="b3d-copy">
+      <span class="eyebrow">Moss &amp; Terrarium Studio</span>
+      <h1>당신의 일상에<br><em class="k">자연</em>을 더하다</h1>
+      <p class="lead">유리병 하나에 자갈, 흙, 이끼, 식물을 차례로 담으면 나만의 작은 숲이 완성됩니다.</p>
+      <div class="cta">
+        <a class="btn solid" href="#shop">키트 둘러보기 <svg><use href="#arr"/></svg></a>
+        <a class="btn ghost" href="#class">기업 · 단체 클래스</a>
+      </div>
+    </div>
+
+    <div class="jar-ui">
+      <p class="jar-cap" id="jarCap"><b>01</b><span>배수층 깔기</span></p>
+      <div class="jar-steps" role="group" aria-label="테라리움 만드는 순서">
+        <button type="button" aria-pressed="false" data-n="1">자갈</button>
+        <button type="button" aria-pressed="false" data-n="2">흙</button>
+        <button type="button" aria-pressed="false" data-n="3">이끼</button>
+        <button type="button" aria-pressed="false" data-n="4">식물</button>
+        <button type="button" aria-pressed="false" data-n="5">완성</button>
+      </div>
+    </div>
+
+    <button type="button" class="b3d-hint" id="b3dDive"><span>병 속으로 들어가기</span><i aria-hidden="true"></i></button>
+
+    <div class="b3d-in" inert>
+      <span class="eyebrow">Inside the jar</span>
+      <h2>유리병 속 <em class="k">작은 숲</em></h2>
+      <p>손바닥만 한 병 안에도 숲의 시간이 흐릅니다.</p>
+      <div class="cta">
+        <a class="btn lime" href="#shop">키트 둘러보기 <svg><use href="#arr"/></svg></a>
+        <button type="button" class="btn line" id="b3dBack">밖으로 나가기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mq" aria-hidden="true">
+  <div class="mq-track">
+    <span>테라리움 DIY 키트</span><span>이끼 · 식물</span><span>직원복지</span><span>자연생태교육</span><span>교사연수</span><span>힐링프로그램</span><span>오프라인 공방</span>
+    <span>테라리움 DIY 키트</span><span>이끼 · 식물</span><span>직원복지</span><span>자연생태교육</span><span>교사연수</span><span>힐링프로그램</span><span>오프라인 공방</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="rv">
+        <span class="sec-no">01 — About</span>
+        <blockquote>“자연과 함께하는<br><mark>여유 있는 삶</mark>을<br>살고 싶어요”</blockquote>
+      </div>
+      <div class="body rv" style="--d:.15s">
+        <p>바쁜 현대인들에게 꿈꾸는 일상의 모습을 물어보면 대체로 비슷한 대답을 합니다. 바쁘고 지친 일상 속에, 자연에서 오는 마음의 여유가 필요하기 때문이 아닐까요.</p>
+        <p>식물은 조용히 자라며 우리의 매 순간을 응원해주고, 감정을 공유할 수 있는 특별한 공간을 만들어줍니다.</p>
+        <p><strong>하이모스와 함께 여러분의 일상에 작은 자연을 선물해보세요.</strong></p>
+        <a class="more" href="about.html">브랜드 이야기 <svg><use href="#arr"/></svg></a>
+      </div>
+    </div>
+    <ul class="facts">
+      <li class="rv"><b>Moss</b><span>직접 재배하는 이끼</span></li>
+      <li class="rv" style="--d:.08s"><b>Kit</b><span>박스 하나로 끝나는 DIY 키트</span></li>
+      <li class="rv" style="--d:.16s"><b>Class</b><span>기업 · 기관 출강 프로그램</span></li>
+      <li class="rv" style="--d:.24s"><b>2025</b><span>차세대농어업경영인 정부포상</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <span class="sec-no">02 — Shop</span>
+        <h2 class="title">Hi, Moss <em>Product</em></h2>
+      </div>
+      <div class="tabs rv" role="group" aria-label="상품 분류" style="--d:.1s">
+        <button aria-pressed="true" data-f="all">전체</button>
+        <button aria-pressed="false" data-f="kit">DIY 원예키트</button>
+        <button aria-pressed="false" data-f="moss">이끼 / 식물</button>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+      <article class="card feat rv" data-c="kit">
+        <a class="thumb" href="product.html?id=20">
+          <img src="https://himoss.co.kr/uploaded/shop_good/20/l_0c97a1276bbeaa83783bf2fff77c0e100.jpg" alt="테라리움 DIY 키트 시리즈 소담" loading="lazy">
+          <span class="badge"><i>BEST</i><i class="sale">69% OFF</i></span>
+        </a>
+        <div class="info">
+          <div><span class="cat">DIY KIT</span><h3>테라리움 DIY 키트 — 시리즈 ‘소담’</h3></div>
+          <div class="price"><span class="pct">69%</span>28,000<small>원</small><del>90,000원</del></div>
+        </div>
+      </article>
+
+      <article class="card rv" data-c="kit" style="--d:.06s">
+        <a class="thumb" href="product.html?id=13">
+          <img src="https://himoss.co.kr/uploaded/shop_good/13/l_cd17d6453a16cec1dc6de4289ec1f7de0.jpg" alt="테라리움 DIY 키트 시리즈 소원" loading="lazy">
+          <span class="badge"><i>BEST</i></span>
+          <span class="quick" aria-hidden="true"><svg><use href="#bag"/></svg></span>
+        </a>
+        <div class="info">
+          <div><span class="cat">DIY KIT</span><h3>테라리움 DIY 키트 — 시리즈 ‘소원’</h3></div>
+          <div class="price">14,000<small>원</small></div>
+        </div>
+      </article>
+
+      <article class="card rv" data-c="kit" style="--d:.12s">
+        <a class="thumb" href="product.html?id=15">
+          <img src="https://himoss.co.kr/uploaded/shop_good/15/l_e194917c3ca4148d907c5667816e22650.jpg" alt="테라리움 DIY 키트 사철" loading="lazy">
+          <span class="badge"><i>BEST</i></span>
+          <span class="quick" aria-hidden="true"><svg><use href="#bag"/></svg></span>
+        </a>
+        <div class="info">
+          <div><span class="cat">DIY KIT</span><h3>테라리움 DIY 키트 ‘사철’</h3></div>
+          <div class="price">35,000<small>원</small></div>
+        </div>
+      </article>
+
+      <article class="card rv" data-c="moss" style="--d:.06s">
+        <a class="thumb" href="product.html?id=16">
+          <img src="https://himoss.co.kr/uploaded/shop_good/16/l_4c46895ee201c8d1df7be4e216910d350.jpg" alt="큰꽃송이이끼" loading="lazy">
+          <span class="badge"><i>BEST</i></span>
+          <span class="quick" aria-hidden="true"><svg><use href="#bag"/></svg></span>
+        </a>
+        <div class="info">
+          <div><span class="cat">MOSS</span><h3>[Hi, Moss] 큰꽃송이이끼</h3></div>
+          <div class="price">4,500<small>원</small></div>
+        </div>
+      </article>
+
+      <article class="card rv" data-c="moss" style="--d:.12s">
+        <a class="thumb" href="product.html?id=17">
+          <img src="https://himoss.co.kr/uploaded/shop_good/17/l_f79530368437a45a6eb9907c8892418b0.jpg" alt="들덩굴초롱이끼" loading="lazy">
+          <span class="badge"><i>BEST</i></span>
+          <span class="quick" aria-hidden="true"><svg><use href="#bag"/></svg></span>
+        </a>
+        <div class="info">
+          <div><span class="cat">MOSS</span><h3>[Hi, Moss] 들덩굴초롱이끼</h3></div>
+          <div class="price">7,000<small>원</small></div>
+        </div>
+      </article>
+
+      <article class="card rv" data-c="moss">
+        <a class="thumb" href="product.html?id=14">
+          <img src="https://himoss.co.kr/uploaded/shop_good/14/l_1ca61b91ef8bb8fd60cf7bf30f2c770c0.jpg" alt="피커스 푸밀라 미니마" loading="lazy">
+          <span class="badge"><i>BEST</i></span>
+          <span class="quick" aria-hidden="true"><svg><use href="#bag"/></svg></span>
+        </a>
+        <div class="info">
+          <div><span class="cat">PLANT</span><h3>[Hi, Moss] 피커스 푸밀라 미니마</h3></div>
+          <div class="price">1,800<small>원</small></div>
+        </div>
+      </article>
+    </div>
+
+    <div style="display:flex;gap:22px;flex-wrap:wrap;margin-top:44px">
+      <a class="more" href="shop.html?cat=1">DIY 원예키트 / 화병 <svg><use href="#arr"/></svg></a>
+      <a class="more" href="shop.html?cat=2">이끼 / 식물 <svg><use href="#arr"/></svg></a>
+      <a class="more" href="shop.html?cat=3">미니어처 / 도구 <svg><use href="#arr"/></svg></a>
+      <a class="more" href="shop.html?cat=4">기업전용 <svg><use href="#arr"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- CLASS -->
+<section class="klass" id="class">
+  <div class="wrap">
+    <div class="klass-top">
+      <div class="rv">
+        <span class="sec-no">03 — Class</span>
+        <h2 class="title">Box로 떠나는<br><em>Little forest</em></h2>
+      </div>
+      <div class="rv" style="--d:.12s">
+        <p>단체로 할 수 있는 재미있고 의미 있는 활동이 없을까? 오래 걸리고 복잡한 사전준비 없이, 편하고 의미 있는 프로그램을 준비해보세요.</p>
+        <ul class="tags"><li># 직원복지</li><li># 자연생태교육</li><li># 교사연수</li><li># 힐링프로그램</li></ul>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li class="rv"><span class="n">01</span><h3>박스 하나에<br>모든 준비가 완료</h3><p>프로그램 세팅 시간이 따로 필요하지 않아요.</p></li>
+      <li class="rv" style="--d:.08s"><span class="n">02</span><h3>손잡이가 있는<br>키트 박스</h3><p>완성 후 편리하고 안전하게 가져가실 수 있어요.</p></li>
+      <li class="rv" style="--d:.16s"><span class="n">03</span><h3>영상과 함께하는<br>쉬운 수업</h3><p>자체 제작 모션/인포그래픽 영상으로 남녀노소 쉽고 재미있게 참여해요.</p></li>
+      <li class="rv" style="--d:.24s"><span class="n">04</span><h3>불참 인원도<br>걱정 없이</h3><p>키트박스만 전달해 주시면 집에서도 손쉽게 만들 수 있어요.</p></li>
+    </ol>
+
+    <div class="duo">
+      <article class="panel rv">
+        <img src="https://himoss.co.kr/uploaded/banner/0039e40f38e81e8823698a91ef70705c.jpeg" alt="테라리움 프로그램에 참여 중인 사람들" loading="lazy">
+        <small>For Team</small>
+        <h3>기업 / 단체 강의</h3>
+        <p>기업, 기관, 학교로 찾아가는 테라리움 프로그램. 재정경제부, 한국서부발전, 논산시 가족센터 등과 함께했습니다.</p>
+        <div class="row">
+          <a class="btn lime" href="contact.html">강의 · 프로그램 의뢰 <svg><use href="#arr"/></svg></a>
+          <a class="btn line" href="class.html">안내자료 보기</a>
+        </div>
+      </article>
+      <article class="panel rv" style="--d:.12s">
+        <img src="https://himoss.co.kr/uploaded/banner/346098bc3c09a41b30b17a9143acb52d.jpg" alt="이끼 정원" loading="lazy">
+        <small>Offline Studio</small>
+        <h3>오프라인 공방</h3>
+        <p>자연의 아름다움을 실내로. 초록빛이 주는 평온함을 세종 공방에서 직접 느껴보세요.</p>
+        <div class="row">
+          <a class="btn line" href="studio.html">일정 확인 · 예약 <svg><use href="#arr"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="stories" id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <span class="sec-no">04 — Stories</span>
+        <h2 class="title">Hi, Moss <em>Stories</em></h2>
+      </div>
+      <a class="more rv" href="stories.html">스토리 전체 보기 <svg><use href="#arr"/></svg></a>
+    </div>
+
+    <div class="st-grid">
+      <a class="st-feat rv" href="story.html">
+        <div class="ph"><img src="https://himoss.co.kr/uploaded/webedit/2602/dd981a454517e81f5db60b46617a2be8afb9dc0e.png" alt="차세대농어업경영인 정부포상 시상식" loading="lazy"></div>
+        <div class="kicker"><b class="award">수상</b><time datetime="2025-12-25">2025.12.25</time></div>
+        <h3>이끼에 대한 진심이 닿아, 차세대농어업경영인 정부포상에 하이모스가 선정되었어요!</h3>
+        <p>재배에 대한 논문과 연구가 현저히 적어 정말 많은 시행착오를 거치며 이끼에 진심을 쏟아왔던 나날들이, 이렇게 좋은 성과로 이어지게 되었습니다.</p>
+      </a>
+
+      <div class="st-list">
+        <a class="rv" href="stories.html">
+          <div class="ph"><img src="https://himoss.co.kr/uploaded/webedit/2612/3a61ed181a80053c1e4a31656772973c7ca65c1a.jpg" alt="" loading="lazy"></div>
+          <div><div class="kicker"><b>출강</b><time datetime="2026-12-01">2026.12.01</time></div><h3>하이모스 테라리움 — 재정경제부</h3><p>작년에 진행하셨던 프로그램이 만족스러워 올해도 문의해주셨다고 해요.</p></div>
+          <span class="arr"><svg><use href="#arr"/></svg></span>
+        </a>
+        <a class="rv" style="--d:.08s" href="stories.html">
+          <div class="ph"><img src="https://himoss.co.kr/uploaded/webedit/2511/78462415bce063895b5d236dee55d2188a61d19e.jpg" alt="" loading="lazy"></div>
+          <div><div class="kicker"><b>출강</b><time datetime="2025-11-15">2025.11.15</time></div><h3>논산가족센터와 함께한 테라리움 프로그램</h3><p>내가 살고 싶은 집의 모습을 꿈꾸며 작품을 만들어나가셨습니다.</p></div>
+          <span class="arr"><svg><use href="#arr"/></svg></span>
+        </a>
+        <a class="rv" style="--d:.16s" href="stories.html">
+          <div class="ph"><img src="https://himoss.co.kr/uploaded/webedit/2511/87beda92f6a04639076ebd7a349f05c52fa7b9ad.jpg" alt="" loading="lazy"></div>
+          <div><div class="kicker"><b>출강</b><time datetime="2025-11-07">2025.11.07</time></div><h3>한국서부발전 태안발전본부와 함께한 테라리움 프로그램</h3><p>50여 분의 직원분들과 함께하는 즐거운 시간이었어요.</p></div>
+          <span class="arr"><svg><use href="#arr"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="insta">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv">
+        <span class="sec-no">05 — Instagram</span>
+        <h2 class="title"><em>@</em>hi_moss_gallery</h2>
+      </div>
+      <a class="more rv" href="https://www.instagram.com/hi_moss_gallery/" target="_blank" rel="noopener">팔로우하기 <svg><use href="#arr"/></svg></a>
+    </div>
+    <div class="ig">
+      <a class="rv" href="https://www.instagram.com/p/DZczgeZGgK3/?img_index=1" target="_blank" rel="noopener"><img src="https://himoss.co.kr/uploaded/banner/77b97d407f9c5b20c0e02dbf6cecb69f.jpg" alt="하이모스 인스타그램 게시물 1" loading="lazy"></a>
+      <a class="rv" style="--d:.08s" href="https://www.instagram.com/p/Dd4-rfGk9MK/?img_index=1" target="_blank" rel="noopener"><img src="https://himoss.co.kr/uploaded/banner/3661602a315e1604d122712c6be0860d.jpg" alt="하이모스 인스타그램 게시물 2" loading="lazy"></a>
+      <a class="rv" style="--d:.16s" href="https://www.instagram.com/p/DeF2tNHE7fA/?img_index=1" target="_blank" rel="noopener"><img src="https://himoss.co.kr/uploaded/banner/0039e40f38e81e8823698a91ef70705c.jpeg" alt="하이모스 인스타그램 게시물 3" loading="lazy"></a>
+      <a class="rv" style="--d:.24s" href="https://www.instagram.com/p/DTiA3O2kX8Q/?img_index=1" target="_blank" rel="noopener"><img src="https://himoss.co.kr/uploaded/banner/346098bc3c09a41b30b17a9143acb52d.jpg" alt="하이모스 인스타그램 게시물 4" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft" id="contact">
+  <div class="wrap">
+    <div class="cta-big">
+      <div class="rv">
+        <h2>일상에 <em class="k">작은 자연</em>을<br>들이고 싶다면.</h2>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:32px">
+          <a class="btn lime" href="contact.html">문의하기 <svg><use href="#arr"/></svg></a>
+          <a class="btn line" href="studio.html">공방 예약</a>
+        </div>
+      </div>
+      <ul class="contact-list rv" style="--d:.12s">
+        <li><span>Tel</span><a href="tel:070-7954-7077">070-7954-7077</a></li>
+        <li><span>E-mail</span><a href="mailto:himoss@naver.com">himoss@naver.com</a></li>
+        <li><span>Studio</span><em style="font-style:normal;text-align:right">세종특별자치시 한누리대로 2143, 401호</em></li>
+      </ul>
+    </div>
+
+    <div class="ft-nav">
+      <div>
+        <a class="logo" href="index.html"><svg><use href="#leaf"/></svg><span>Hi, <i>Moss</i></span></a>
+        <p class="biz">상호 : 하이모스 · 대표 : 유태욱<br>사업자등록번호 : 660-17-01304<br>통신판매번호 : 제 2022-세종-0201 호</p>
+        <div class="sns">
+          <a href="https://www.instagram.com/hi_moss_gallery/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/channel/UCE5pEJ5-0zAh6eAHQtpkeTA" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div><h4>Shop</h4><ul>
+        <li><a href="shop.html?cat=1">DIY 원예키트/화병</a></li>
+        <li><a href="shop.html?cat=2">이끼/식물</a></li>
+        <li><a href="shop.html?cat=3">미니어처/도구</a></li>
+        <li><a href="shop.html?cat=4">기업전용</a></li></ul></div>
+      <div><h4>Class</h4><ul>
+        <li><a href="class.html">기업/단체 강의</a></li>
+        <li><a href="studio.html">오프라인 공방</a></li></ul></div>
+      <div><h4>Community</h4><ul>
+        <li><a href="stories.html">Hi, Moss 스토리</a></li>
+        <li><a href="review.html">리뷰</a></li>
+        <li><a href="notice.html">알림/안내사항</a></li>
+        <li><a href="gallery.html">사진/영상</a></li></ul></div>
+      <div><h4>About</h4><ul>
+        <li><a href="about.html">하이모스</a></li>
+        <li><a href="contact.html">문의하기</a></li></ul></div>
+    </div>
+
+    <div class="ft-btm">
+      <span>Copyright © 하이모스. All Rights Reserved.</span>
+      <nav aria-label="정책">
+        <a href="https://himoss.co.kr/member/terms.php">이용약관</a>
+        <a href="https://himoss.co.kr/member/privacy.php">개인정보처리방침</a>
+        <a href="https://himoss.co.kr/sub/pop_email.html">이메일무단수집거부</a>
+      </nav>
+    </div>
+  </div>
+  <div class="wordmark" aria-hidden="true">Hi, <i>Moss</i></div>
+</footer>
+
+<script src="../assets/site.js"></script>
+<script src="../assets/motion-b.js"></script>
+</body>
+</html>
